@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 3 - Аккордеон</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="red-stripe top-stripe"></div>
+    
+    <div class="header-left">
+        <div class="burger-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="header-text">текст</div>
+    </div>
+
+    <div class="page-title">Аккордеон</div>
+    
+    <div class="accordion-container">
+        <div class="accordion-tab" data-tab="1">
+            <div class="accordion-header">
+                <span class="accordion-title">Таб 1</span>
+                <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+                <ul class="accordion-list">
+                    <li>— Элемент 1</li>
+                    <li>— Элемент 2</li>
+                    <li>— Элемент 3</li>
+                    <li>— Элемент 4</li>
+                    <li>— Элемент 5</li>
+                    <li>— Элемент 6</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="accordion-tab" data-tab="2">
+            <div class="accordion-header">
+                <span class="accordion-title">Таб 2</span>
+                <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+                <ul class="accordion-list">
+                    <li>— Элемент 1</li>
+                    <li>— Элемент 2</li>
+                    <li>— Элемент 3</li>
+                    <li>— Элемент 4</li>
+                    <li>— Элемент 5</li>
+                    <li>— Элемент 6</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="accordion-tab" data-tab="3">
+            <div class="accordion-header">
+                <span class="accordion-title">Таб 3</span>
+                <i class="fas fa-chevron-down accordion-icon"></i>
+            </div>
+            <div class="accordion-content">
+                <ul class="accordion-list">
+                    <li>— Элемент 1</li>
+                    <li>— Элемент 2</li>
+                    <li>— Элемент 3</li>
+                    <li>— Элемент 4</li>
+                    <li>— Элемент 5</li>
+                    <li>— Элемент 6</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="continue-btn-container">
+        <button class="continue-btn" id="continue-btn" disabled>
+            Продолжить
+        </button>
+    </div>
+
+    <div class="red-stripe bottom-stripe"></div>
+    
+    <script src="accordion.js"></script>
+</body>
+</html>
